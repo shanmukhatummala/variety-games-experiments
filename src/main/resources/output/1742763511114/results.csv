@@ -1,0 +1,5 @@
+gameBatchNumber,numOfNodes,numOfEmptyNodes,numOfTypes,typeOfGraph,degreeOfGraph,areTypesSymmetric,numOfGamesRan,isSeedFromUser,seedUsed,avgInitialColorfulEdges,avgFinalColorfulEdges,avgInitialSocialWelfare,avgFinalSocialWelfare,finalColorfulEdgesForBestJump,finalSocialWelfareForBestJump,simAvgInitialColorfulEdges,simAvgFinalColorfulEdges,simAvgInitialSocialWelfare,simAvgFinalSocialWelfare,simFinalColorfulEdgesForBestJump,simFinalSocialWelfareForBestJump
+1,1000,5,2,Cylinder Graph,3,Yes,10,false,154654656802900,768.0,1025.3,886.0,995.0,1024.7,994.9,39.3,321.9,78.6,297.9,1064.1,991.2
+1,1000,5,2,Cylinder Graph,3,Yes,10,false,146462473477640,724.0,993.9,871.0,993.6,996.1,993.6,147.0,1050.9,294.0,993.3,1048.6,992.5
+1,1000,5,2,Cylinder Graph,3,Yes,10,false,279334668919912,749.0,1016.7,873.0,993.7,1014.7,993.1,163.0,1026.6,326.0,991.6,1025.3,994.2
+1,1000,5,2,Cylinder Graph,3,Yes,10,false,29603672919004,724.0,1015.1,863.0,994.1,1017.0,993.9,135.0,1044.0,270.0,991.2,1058.3,992.9

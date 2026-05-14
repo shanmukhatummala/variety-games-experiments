@@ -1,0 +1,6 @@
+gameBatchNumber,numOfNodes,numOfEmptyNodes,numOfTypes,typeOfGraph,degreeOfGraph,areTypesSymmetric,numOfGamesRan,isSeedFromUser,seedUsed,avgInitialColorfulEdges,avgFinalColorfulEdges,avgInitialSocialWelfare,avgFinalSocialWelfare,finalColorfulEdgesForBestJump,finalSocialWelfareForBestJump,simAvgInitialColorfulEdges,simAvgFinalColorfulEdges,simAvgInitialSocialWelfare,simAvgFinalSocialWelfare,simFinalColorfulEdgesForBestJump,simFinalSocialWelfareForBestJump
+1,1000,5,4,Torus,4,Yes,10,false,22794325549044,1528.0,1626.6,2048.0,2137.6,1619.0,2135.0,500.0,1123.2,863.0,1508.9,1146.0,1543.0
+1,1000,5,4,Torus,4,Yes,10,false,117325256900,1467.0,1570.4,2033.0,2135.4,1486.0,2054.0,588.0,1159.9,963.0,1532.5,1169.0,1508.0
+1,1000,5,4,Torus,4,Yes,10,false,258160158657788,1445.0,1616.9,2009.0,2163.1,1515.0,2077.0,539.0,1093.1,931.0,1502.1,1089.0,1457.0
+1,1000,5,4,Torus,4,Yes,10,false,31313059694868,1491.0,1592.9,2034.0,2126.7,1507.0,2053.0,510.0,1135.1,860.0,1494.9,1145.0,1482.0
+1,1000,5,4,Torus,4,Yes,10,false,96050658840724,1488.0,1591.9,2048.0,2139.7,1529.0,2082.0,486.0,1139.6,856.0,1516.6,1106.0,1505.0
